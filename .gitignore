@@ -1,7 +1,7 @@
-
+﻿
 out_schedule*.csv
 out_certificate.txt
-verdict*.json
+/verdict*.json
 manual_schedule.csv
 demo_pack/
 mubrahan_demo.zip
